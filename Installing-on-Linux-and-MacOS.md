@@ -3,7 +3,8 @@
 - Conda: open-source, cross-platform, language-agnostic package manager
 - Install Conda: (commands work on Linux (+WSL2) and MacOS)
   ```bash
-  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-$(uname)-$(uname -m).shbash Miniconda3-latest-$(uname)-$(uname -m).sh  # init conda: yes ; restart shell
+  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-$(uname)-$(uname -m).sh
+  bash Miniconda3-latest-$(uname)-$(uname -m).sh  # init conda: yes ; restart shell
   conda config --set auto_activate_base false     # otherwise conda is always active
   ```
 - Install mHM in a new conda environment:
