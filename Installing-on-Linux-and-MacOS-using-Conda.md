@@ -14,8 +14,6 @@
   ```bash
   conda create -y --prefix ./mhm_env              # environment in local folder
   conda activate ./mhm_env                        # activate this environment
-  conda install -y git cmake make fypp fortran-compiler netcdf-fortran
-  git clone https://git.ufz.de/mhm/mhm.git && cd mhm
-  source CI-scripts/compile
+  conda install mhm
   ./mhm
   ```
